@@ -15,10 +15,12 @@ def main():
 
 
 def update_teams():
+    """Fetch and save the latest teams data from nba_api."""
     df = pd.DataFrame(api_client.fetch_raw_teams())
     save_df_csv(df, TEAMS_PATH)
 
 def update_players():
+    """Fetch and save the latest players data from nba_api."""
     df = pd.DataFrame(api_client.fetch_raw_players())
     save_df_csv(df, PLAYERS_PATH)
 
